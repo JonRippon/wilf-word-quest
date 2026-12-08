@@ -53,4 +53,4 @@ Sounds are generated in the browser, and words are read aloud using the browser'
 - [Claude](https://claude.ai/) for designing and building the game, one conversation at a time
 - Plain HTML, CSS and JavaScript
 
-Read the story behind it: [How I Turned My Son's Spelling Homework Into a Football Tournament](#) *(link coming soon)*
+Read the story behind it: [How I Turned My Son's Spelling Homework Into a Football Tournament](https://medium.com/@jonrippon/how-i-turned-my-sons-spelling-homework-into-a-football-tournament-b4ba48545ff6?sharedUserId=jonrippon)
